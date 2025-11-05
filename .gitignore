@@ -1,0 +1,33 @@
+# 🔑 SECURITY: Ignore all environment variables (CRITICAL)
+**/.env
+
+# 💾 DEPENDENCY AND BUILD FOLDERS
+# Ignore all node_modules folders across all services
+**/node_modules
+# Ignore all frontend build/distribution folders
+**/dist
+**/dist-ssr
+/frontend/package-lock.json
+/backend/package-lock.json
+/ai-service/package-lock.json
+
+# 📂 BACKEND/FILE STORAGE
+# Ignore the temporary folder where Multer saves uploaded photos
+/backend/uploads/
+
+# 📜 LOGS AND TEMP FILES
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+**/coverage/
+
+# 🛠️ EDITOR AND SYSTEM FILES
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

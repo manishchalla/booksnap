@@ -1,0 +1,19 @@
+# 📦 Build Output
+# The root .gitignore already has /dist and /dist-ssr, but we keep this for local dev consistency.
+/dist
+/dist-ssr
+
+# 🔨 Vite/Local Files
+*.local
+
+# 💻 Editor directories and files
+# VS Code specific files (we keep extensions.json for team settings)
+.vscode/
+!.vscode/extensions.json
+
+# IDE files (e.g., WebStorm/IntelliJ)
+.idea
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
